@@ -61,3 +61,21 @@ body {
   grid-column: 1;
   grid-row: 1 / span 2;
 }
+
+.main-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1rem;
+}
+
+.project-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(100px, 1fr));
+  gap: 1rem;
+}
+
+.cards,
+.announcement-content,
+.trending-content {
+  background-color: var(--card-color);
+}
