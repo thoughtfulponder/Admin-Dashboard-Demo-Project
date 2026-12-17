@@ -66,6 +66,7 @@ body {
   display: grid;
   grid-template-columns: 2fr 1fr;
   gap: 1rem;
+  margin: 1rem;
 }
 
 .project-cards {
@@ -78,4 +79,5 @@ body {
 .announcement-content,
 .trending-content {
   background-color: var(--card-color);
+  padding: 1rem;
 }
