@@ -42,6 +42,14 @@ body {
   grid-template-columns: 2fr 1fr;
 }
 
+input[type="search"] {
+  background-color: var(--background-color);
+  width: 100%;
+  padding: .5rem;
+  border-radius: 20px;
+  border: none;
+}
+
 /*.sub-section {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
