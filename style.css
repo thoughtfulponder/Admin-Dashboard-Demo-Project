@@ -70,6 +70,18 @@ input[type="search"] {
   background-color: var(--sidebar-color);
   grid-column: 1;
   grid-row: 1 / span 2;
+  color: var(--card-color);
+  padding: 1rem;
+}
+
+.sidebar-heading {
+  display: flex;
+  gap: 1rem;
+}
+
+.sidebar-heading .icons {
+  width: 50px;
+  filter: invert(100%);
 }
 
 .main-content {
