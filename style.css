@@ -40,7 +40,7 @@ body {
 
 .header-section {
   display: grid;
-  grid-template-columns: 2fr 1fr;
+  grid-template-columns: 3fr 2fr;
 }
 
 input[type="search"] {
@@ -64,6 +64,11 @@ input[type="search"] {
   align-items: center;
   gap: 1rem;
   padding: 1rem;
+}
+
+.notification {
+  border: none;
+  background-color: var(--header-color);
 }
 
 .sidebar {
