@@ -3,7 +3,8 @@
   --header-color: white;
   --sidebar-color: deepskyblue;
   --card-color: white;
-  --button-color: deepskyblue;
+  --button-background-color: deepskyblue;
+  --button-color: white;
   --search-bar-color: lightgrey;
   --border-left-color: orange;
 }
