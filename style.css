@@ -140,4 +140,7 @@ ul {
 
 .news-section {
   grid-row: span 2;
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 2rem;
 }
